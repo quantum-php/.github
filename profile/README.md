@@ -86,14 +86,12 @@ Start with the [Getting Started guide](https://quantumphp.io/v3.0/getting-starte
 
 ## Learn more
 
-- [Quantum PHP website](https://quantumphp.io)
-- [Documentation](https://quantumphp.io)
-- [GitBook documentation](https://quantumphp.gitbook.io/docs)
-- [Read the Docs mirror](https://quantum-php-framework.readthedocs.io/)
-- [Framework issues](https://github.com/quantum-php/framework/issues)
-- [Project issues](https://github.com/quantum-php/project/issues)
-- [GitHub Discussions](https://github.com/quantum-php/framework/discussions)
-- [Sponsor Quantum](https://github.com/sponsors/quantum-php)
+- **Docs:**
+  [Website](https://quantumphp.io) | [Documentation](https://quantumphp.io/v3.0/getting-started/introduction) │ [GitBook](https://quantumphp.gitbook.io/docs) | [Read the Docs](https://quantum-php-framework.readthedocs.io/)
+- **Community:**
+  [Discord](https://discord.gg/hNQEHhyYGZ) | [GitHub Discussions](https://github.com/quantum-php/framework/discussions) │ [X](https://x.com/quantumphp) | [Bluesky](https://bsky.app/profile/quantumphp.io) │ [Mastodon](https://phpc.social/@quantumphp) | [Reddit](https://www.reddit.com/r/quantumphp/) │ [daily.dev](https://daily.dev/squads/quantumphp)
+- **Contribute:**
+  [Framework issues](https://github.com/quantum-php/framework/issues) │ [Project issues](https://github.com/quantum-php/project/issues) | [Sponsor Quantum](https://github.com/sponsors/quantum-php)
 
 ## Contributing
 
